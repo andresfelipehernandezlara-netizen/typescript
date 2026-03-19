@@ -1,0 +1,1 @@
+{"version":3,"file":"persona.d.ts","sourceRoot":"","sources":["persona.ts"],"names":[],"mappings":"AAAA,qBAAa,OAAO;IAGL,MAAM,EAAE,MAAM;IACd,IAAI,EAAE,MAAM;gBADZ,MAAM,EAAE,MAAM,EACd,IAAI,EAAE,MAAM;IAGvB,OAAO,IAAI,MAAM;CAIpB"}
